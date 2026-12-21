@@ -14,5 +14,5 @@ jobs:
       - uses: actions/upload-artifact@v7
         with:
           name: darkmatterui-jar
-          path: darkmatterui/build/libs/*.jar
+          path: build/libs/*.jar
           if-no-files-found: error
