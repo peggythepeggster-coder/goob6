@@ -10,7 +10,7 @@ jobs:
         with:
           java-version: '25'
           distribution: 'microsoft'
-      - run: cd darkmatterui && bash ./gradlew build --stacktrace
+      - run: bash ./gradlew build --stacktrace
       - uses: actions/upload-artifact@v7
         with:
           name: darkmatterui-jar
